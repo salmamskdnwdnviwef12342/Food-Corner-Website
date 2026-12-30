@@ -45,3 +45,4 @@ Food-Corner/
 - The reservation form validates the entered information in the browser. It is a front-end demonstration and does not send data to a real restaurant server.
 - The photos are loaded from Unsplash image URLs with resized/compressed image parameters.
 - Before publishing, test all navigation links, images, and form interactions.
+Project by: Salma Alaa Ali
